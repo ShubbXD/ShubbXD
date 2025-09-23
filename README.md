@@ -1,24 +1,24 @@
 ## Hi there 👋 I'm Shubhangam Biswal  
 
-🚀 Tech-driven 4th-year Computer Science & Engineering student passionate about **IoT, Software Development, and Edge AI**.  
+Tech-driven 4th-year Computer Science & Engineering student passionate about **IoT, Software Development, and Edge AI**.  
 I love building scalable, real-world solutions—from **smart mining safety systems** to **IoT-enabled navigation & soil testing devices**.  
 
 ---
 
-### 🔭 Current Work
+### Current Work
 - Research & Development Intern @ **OneWholeSale** → Designing a **Soil Testing Machine** with unique USPs.  
 - Exploring **IoT + Edge AI** applications for **health, safety, and agriculture**.  
 
-### 🌱 Currently Learning
+### Currently Learning
 - **GraphQL** & Advanced **MERN Stack** development  
 - **Edge Computing & AI/ML integration** for IoT  
 - Agile project management tools (**Scrum, Kanban, JIRA**)  
 
-### 👯 Looking to Collaborate On
+### Looking to Collaborate On
 - **IoT-driven real-world solutions** (mining, healthcare, agriculture)  
 - **Full-stack web apps** with MERN & scalable architectures  
 
-### 💡 University Projects
+### University Projects
 - **Klarvick Helm** → Real-time underground mining safety solution with IoT + Edge AI (85% hazard detection accuracy).  
 - **RoamRide** → Car rental platform with **Arduino, GPS & GSM** powered real-time tracking.  
 - **StationWay** → Smart navigation system for railway stations using **IoT sensors + ML + Lidar mapping**.  
