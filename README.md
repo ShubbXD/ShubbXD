@@ -12,7 +12,7 @@ I love building scalable, real-world solutions—from **smart mining safety syst
 ### Currently Learning
 - **GraphQL** & Advanced **MERN Stack** development  
 - **Edge Computing & AI/ML integration** for IoT  
-- Agile project management tools (**Scrum, Kanban, JIRA**)  
+- Agile project management tools (**Agile,JIRA**)  
 
 ### Looking to Collaborate On
 - **IoT-driven real-world solutions** (mining, healthcare, agriculture)  
